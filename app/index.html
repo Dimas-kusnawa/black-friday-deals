@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHunt — Real Black Friday Deals, Checked 28 Nov 2026</title>
+<meta name="description" content="23 real Black Friday and Cyber Monday deals, each price-checked on 28 Nov 2026 at its store, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>DealHunt <span class="tag">Black Friday 2026</span></h1>
+  <p>Real deals, checked by hand — every price read at its store or in a deals
+  source naming the store, with an honest verdict on whether it is really a deal.</p>
+  <div class="stats">
+    <span>23 deals checked</span>
+    <span>7 NEW LOWs</span>
+    <span>4 stores</span>
+    <span>Checked 28 Nov 2026</span>
+  </div>
+</header>
+
+<div class="filters" role="search">
+  <input type="search" id="search" placeholder="Search deals — try “airpods”, “TV”, “LEGO”…" aria-label="Search deals">
+  <label for="store-filter">Store</label>
+  <select id="store-filter">
+    <option value="All">All stores</option>
+  </select>
+  <label for="discount-filter">Discount</label>
+  <select id="discount-filter">
+    <option value="">Any discount</option>
+    <option value="20">20% off or more</option>
+    <option value="40">40% off or more</option>
+    <option value="50">50% off or more</option>
+  </select>
+  <label for="sort">Sort</label>
+  <select id="sort">
+    <option value="best">Best deals first</option>
+    <option value="discount">Biggest % off</option>
+    <option value="savings">Most dollars saved</option>
+    <option value="price-low">Lowest price</option>
+    <option value="price-high">Highest price</option>
+  </select>
+  <div id="category-bar" role="group" aria-label="Filter by category"></div>
+</div>
+
+<main>
+  <p id="result-count" aria-live="polite"></p>
+  <div id="deal-grid"></div>
+  <div id="empty" hidden>
+    <strong>No deals match that search.</strong>
+    <p>Try a different word, or clear a filter above.</p>
+  </div>
+</main>
+
+<footer>
+  <p class="legend"><b>Verdicts:</b> NEW LOW — cheapest price seen in this sale.
+  STRONG PRICE — a real cut worth buying. ROUTINE — a genuine discount, but one
+  seen before or only a small cut. Discounts are computed from the sale and
+  usual prices shown, so the % always adds up.</p>
+  <p>Deal links open the store's own search for that exact product. Prices were
+  checked on 28 Nov 2026 and can change or sell out — confirm the price at the
+  store before you buy. Black Friday was 27 Nov; most sales run to 29 Nov and
+  Cyber Monday is 30 Nov 2026.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
